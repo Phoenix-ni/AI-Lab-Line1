@@ -103,6 +103,16 @@ docker run --rm -v "${PWD}/demo:/data" mdcheck
 docker run --rm -v "$(pwd)/demo:/data" mdcheck --dir /data --toc /data/TOC.md
 ```
 
+## 运行截图
+
+本地 Windows 终端运行（检出 2 个死链/坏图，退出码 1）：
+
+![本地运行截图](assets/local-run.png)
+
+WSL 中 Docker 构建镜像并挂载 `demo/` 目录运行（结果与本地一致，验证跨环境可复现）：
+
+![Docker 运行截图](assets/docker-run.png)
+
 ## 项目结构
 
 ```
