@@ -1,0 +1,9 @@
+在代码编写过程中,我使用class Douban:将爬虫分装成一类,以方便后续扩展和分类
+用self .URL为其绑定URL属性
+使用request.get()发起GET请求
+使用代码中的(0,251,25)生成0,25,50,75,250的步长,配合params完成翻页抓取
+使用User-agent来避免豆瓣的拒绝
+使用BeautifulSoup(html.text,'html.parser')将杂乱的HTML字符串转化为结构化的对象
+使用item.select(...)使它返回列表
+{0}作索引返回元素
+.text来返回纯文本内容
