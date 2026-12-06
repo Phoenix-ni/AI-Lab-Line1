@@ -17,6 +17,5 @@ with open(r"D:\git\Gitfile\members\第二周任务\douban.csv","w",encoding="utf
         for obj in obj_list:
             title=obj.select_one('.info .hd span.title').get_text(strip=True)
             score=obj.select_one('.info .bd .rating_num').get_text(strip=True)
-            people=obj.select_one('.info')
             w.writerow([title,score])
         time.sleep(1)
